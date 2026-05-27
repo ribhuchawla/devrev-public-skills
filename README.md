@@ -16,7 +16,7 @@ These skills are designed to work with agent runtimes that follow the Claude Age
 | [**screen-reader**](https://github.com/ribhuchawla/devrev-skill-screen-reader) | Reads content visible on the user's screen using a 5-layer approach (browser JS, window metadata, app-specific readers, accessibility API, OCR). Gives an AI agent live situational awareness without requiring browser extensions or special permissions. |
 | [**skill-evaluator**](https://github.com/ribhuchawla/devrev-skill-skill-evaluator) | Comprehensive validation framework for agent skills before publishing. Validates Python scripts, UI files, security, metadata, and runs synthetic tests with documentation-drift detection. |
 | [**ui**](https://github.com/ribhuchawla/devrev-skill-ui) | Builds, creates, and renders production-quality UIs on demand — dashboards, forms, settings pages, interfaces. Design-system-aware, token-based, polished out of the box. |
-| [**ui-publisher**](https://github.com/ribhuchawla/devrev-skill-ui-publisher) | Uploads locally generated HTML to DevRev as artifacts and returns shareable PAT-gated viewer URLs. Automatically chained after the `ui` skill, or invoked directly to publish/re-publish pages. |
+| [**ui-publisher**](https://github.com/ribhuchawla/devrev-skill-ui-publisher) | Publishes HTML pages to DevRev with composable access control: personal (owner-only), internal (org-wide), or public (7-day signed URL). Supports per-user / per-group sharing, ACL updates on existing pages, and reverse-lookup of recent publishes. |
 
 ## Installing a skill
 
@@ -61,4 +61,4 @@ Each skill repo specifies its own license. Unless otherwise noted, skills are MI
 
 ---
 
-_Skill count: 7 · Last updated: April 2026_
+_Skill count: 7 · Last updated: May 2026_
